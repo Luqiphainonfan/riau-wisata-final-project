@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export NODE_ENV=production
+
+if [[ -z "${FIGMA_EID:-}" ]]; then
+  export WISATA_LOCAL_MODE=true
+  current_secret="${PAYLOAD_SECRET:-}"
+  if (( ${#current_secret} < 16 )); then
+    export PAYLOAD_SECRET
+    PAYLOAD_SECRET="$(node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('hex'))")"
+  fi
+  echo "[deploy] FIGMA_EID is unavailable; using local config for the production build"
+fi
+
+pnpm run build
+[[ -d ".next" ]] || {
+  echo "Expected build output at .next" >&2
+  exit 1
+}
+figma make deploy --build-dir .next --adapter nextjs

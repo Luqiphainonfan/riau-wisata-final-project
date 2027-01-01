@@ -1,0 +1,37 @@
+.tourism-overview {
+  padding: 2rem;
+  border: 1px solid var(--theme-elevation-150);
+  border-radius: .75rem;
+  background: var(--theme-elevation-50);
+}
+.tourism-overview > p:first-child { color: var(--theme-text); letter-spacing: .12em; font-size: .75rem; }
+.tourism-overview h2 { font-size: 2rem; line-height: 1.15; }
+.tourism-overview a { text-underline-offset: .2em; }
+.tourism-stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin-top: 2rem; }
+.tourism-stat-grid article { border-top: 2px solid #e4513f; padding: 1rem; background: var(--theme-elevation-0); }
+.tourism-stat-grid strong { font-size: 2rem; }
+.tourism-stat-grid small { color: var(--theme-elevation-600); display: block; }
+.tourism-stat-grid strong { display: block; line-height: 1.15; margin-top: .35rem; }
+@media (max-width: 480px) { .tourism-overview { padding: 1rem; } .tourism-overview h2 { font-size: 1.5rem; } }
+.tourism-overview h3 { font-size: 1rem; margin: 2rem 0 0; }
+.tourism-overview h4 { margin: .25rem 0; }
+.tourism-actions { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 1rem; align-items: center; }
+.tourism-actions a { font-size: .9rem; }
+.tourism-actions .tourism-primary { background: #e4513f; color: #fff; padding: .55rem 1rem; border-radius: .375rem; text-decoration: none; }
+.tourism-recent { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .5rem; }
+.tourism-recent li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding: .6rem .8rem; background: var(--theme-elevation-0); }
+.tourism-recent span { color: var(--theme-elevation-600); font-size: .85rem; }
+
+.admin-dashboard-link {
+  display: flex; align-items: center; gap: .5rem;
+  padding: .5rem var(--base, 1rem); margin: .5rem 0;
+  color: var(--theme-text); text-decoration: none; font-weight: 600;
+  border-left: 3px solid transparent;
+}
+.admin-dashboard-link:hover { background: var(--theme-elevation-100); }
+.admin-dashboard-link[data-active] { border-left-color: #e4513f; background: var(--theme-elevation-50); }
+
+.destination-admin-login { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--theme-elevation-150); text-align: center; }
+.destination-admin-login p { margin: 0 0 0.75rem; color: var(--theme-elevation-600); font-size: 0.875rem; }
+.destination-admin-login__button { display: inline-flex; align-items: center; justify-content: center; width: 100%; box-sizing: border-box; padding: 0.7rem 1rem; border: 1px solid #e4513f; border-radius: 4px; color: #e4513f; font-weight: 600; text-decoration: none; }
+.destination-admin-login__button:hover { background: #e4513f; color: #fff; }

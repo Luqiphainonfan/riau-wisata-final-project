@@ -1,0 +1,11 @@
+{
+  "title": "riausite",
+  "description": "A bootstrapping and deployment setup tool that prepares imported projects for verification and preview, helping developers launch and validate their work.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ -z "${FIGMA_EID:-}" ]]; then
+  # Imported projects can be previewed before their managed Payload
+  # environment is initialized by using the repository's SQLite mode.
+  export WISATA_LOCAL_MODE=true
+  current_secret="${PAYLOAD_SECRET:-}"
+  if (( ${#current_secret} < 16 )); then
+    # Same file scripts/local.mjs uses (data/ is git-ignored), so admin sessions
+    # survive dev-server restarts and match the pnpm local:* commands.
+    secret_dir="${LOCAL_DATA_DIR:-data}"
+    secret_file="$secret_dir/.local-secret"
+    if [[ ! -s "$secret_file" ]]; then
+      mkdir -p "$secret_dir"
+      (umask 077; node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('hex'))" > "$secret_file")
+    fi
+    export PAYLOAD_SECRET
+    PAYLOAD_SECRET="$(cat "$secret_file")"
+  fi
+  echo "[dev] FIGMA_EID is unavailable; using local SQLite preview mode"
+  # data/ is git-ignored and wiped when the sandbox resets. The init is idempotent: it applies the schema,
+  # restores missing seed content and media files, and provisions the local development admin.
+  # It never deletes or overwrites existing records. If it fails, the server still starts and /admin
+  # keeps working; the site shows a clear error instead of silently empty pages.
+  pnpm local:init || echo "[dev] Local initialisation reported problems (see above); run pnpm local:init to retry"
+else
+  pnpm generate:importmap
+fi
+
+exec pnpm run dev

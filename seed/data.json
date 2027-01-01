@@ -1,0 +1,1164 @@
+{
+  "_note": "Exported read-only from the managed Wisata Riau environment. Relationships are expressed by slug/filename so the seed is database-agnostic. Records marked as sample keep their original informationNote.",
+  "media": [
+    {
+      "filename": "10e4d9c7-39dd-41df-9ac5-d9948bb3bf03-1723099526432-27ea8ff488c51485fbf5875ce60571c8-original.jpg",
+      "alt": "Theme Park Asia Farm"
+    },
+    {
+      "filename": "village-original.jpg",
+      "alt": "Illustrative travel photography (village); not verified destination photography"
+    },
+    {
+      "filename": "highlands-original.jpg",
+      "alt": "Illustrative travel photography (highlands); not verified destination photography"
+    },
+    {
+      "filename": "coast-original.jpg",
+      "alt": "Illustrative travel photography (coast); not verified destination photography"
+    },
+    {
+      "filename": "rafting-original.jpg",
+      "alt": "Illustrative travel photography (rafting); not verified destination photography"
+    },
+    {
+      "filename": "river-original.jpg",
+      "alt": "Illustrative travel photography (river); not verified destination photography"
+    },
+    {
+      "filename": "city-original.jpg",
+      "alt": "Illustrative travel photography (city); not verified destination photography"
+    },
+    {
+      "filename": "hero-original.jpg",
+      "alt": "Illustrative travel photography (hero); not verified destination photography"
+    },
+    {
+      "filename": "anjung-seni-idrus-tintin-original.jpg",
+      "alt": "Anjung Seni Idrus Tintin, the Malay cultural centre in Pekanbaru.",
+      "credit": "Photo: D.W. Fisher-Freberg, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anjung_Seni_Idrus_Tintin.JPG"
+    },
+    {
+      "filename": "gelombang-bono-original.jpg",
+      "alt": "Riders on a dugout canoe in the Bono tidal wave on the Kampar River.",
+      "credit": "Photo: Domiyanto1977, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bekudo_Bono.jpg"
+    },
+    {
+      "filename": "waduk-koto-panjang-original.jpg",
+      "alt": "Koto Panjang Reservoir with forested hills in Kampar.",
+      "credit": "Photo: Fadillah Jafar, CC BY 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waduk_Koto_Panjang.jpg"
+    },
+    {
+      "filename": "mal-ska-pekanbaru-original.jpg",
+      "alt": "Mal SKA shopping mall in Pekanbaru.",
+      "credit": "Photo: Aldo samulo, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mal_SKA.JPG"
+    },
+    {
+      "filename": "makam-marhum-pekan-original.jpg",
+      "alt": "Marhum Pekan tomb complex in Pekanbaru.",
+      "credit": "Photo: DinaMardiati, CC BY 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komplek_Makam_Marhum_Pekan_(5).jpg"
+    },
+    {
+      "filename": "candi-muara-takus-original.jpg",
+      "alt": "Brick stupas of Muara Takus Temple in Kampar.",
+      "credit": "Photo: Anandajoti Bhikkhu from Sadao, Thailand, CC BY 2.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:003_Site_from_South-West_(38244920665).jpg"
+    },
+    {
+      "filename": "sang-nila-utama-original.jpg",
+      "alt": "Sang Nila Utama Regional Museum in Pekanbaru.",
+      "credit": "Photo: Harditaher, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_Sang_Nila_Utama.jpg"
+    },
+    {
+      "filename": "sungai-siak-siak-sri-indrapura-original.jpg",
+      "alt": "A ship on the Siak River at Siak Sri Indrapura.",
+      "credit": "Photo: Okutabia, CC0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sungai_Siak,_Siak.jpg"
+    },
+    {
+      "filename": "siak-palace-original.jpg",
+      "alt": "The Siak Sri Indrapura Palace (Istana Siak).",
+      "credit": "Photo: Wagino 20100516, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Istana_Kerajaan_Siak_(2).jpg"
+    },
+    {
+      "filename": "masjid-syahabuddin-siak-original.jpg",
+      "alt": "Syahabuddin Mosque in Siak Sri Indrapura.",
+      "credit": "Photo: Hazen Lel, CC0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_Syahabuddin_Siak_eksterior.jpg"
+    },
+    {
+      "filename": "tangsi-belanda-siak-original.jpg",
+      "alt": "Tangsi Belanda, the old Dutch barracks in Siak.",
+      "credit": "Photo: Taufik Hadris, CC BY 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tangsi_Belanda_(1).jpg"
+    },
+    {
+      "filename": "jembatan-tengku-agung-sultanah-latifah-original.jpg",
+      "alt": "Tengku Agung Sultanah Latifah Bridge in Siak at dusk.",
+      "credit": "Photo: anwar siak from Kesultanan Siak, indonesia, CC BY 2.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jembatan_Tengku_Agung_Sultanah_Latifah.jpg"
+    },
+    {
+      "filename": "taman-nasional-tesso-nilo-original.jpg",
+      "alt": "An elephant trek through Tesso Nilo National Park.",
+      "credit": "Photo: A. C. Shapiro from Capitol City, USA, CC BY 2.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesso_Nilo_2009.jpg"
+    },
+    {
+      "filename": "ulu-kasok-original.jpg",
+      "alt": "Sunset over the Koto Panjang reservoir seen from Ulu Kasok.",
+      "credit": "Photo: Zahra Alda Amelia Putri, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senja_di_Ulu_Kasok_Kampar.png"
+    },
+    {
+      "filename": "story-pacu-jalur-kuansing.jpg",
+      "alt": "Pacu Jalur, lomba dayung perahu panjang tradisional masyarakat Kuantan Singingi, Riau"
+    },
+    {
+      "filename": "story-bakar-tongkang-rokan-hilir.jpg",
+      "alt": "Perayaan pembakaran tongkang (Bakar Tongkang) di Bagansiapiapi, Rokan Hilir"
+    },
+    {
+      "filename": "story-festival-perahu-baganduang.jpg",
+      "alt": "Perahu Baganduang, perahu tradisional dari beberapa sampan yang disatukan, pada festival di Kuantan Singingi"
+    },
+    {
+      "filename": "story-ikan-patin-kuah-tempoyak.jpg",
+      "alt": "Ikan patin dalam kuah tempoyak (foto ilustrasi hidangan patin)"
+    },
+    {
+      "filename": "story-bandara-ssk-ii-pekanbaru.jpg",
+      "alt": "Aula keberangkatan Bandara Sultan Syarif Kasim II, Pekanbaru"
+    },
+    {
+      "filename": "taman-nasional-zamrud-original.jpg",
+      "alt": "Aerial view of Lake Pulau Besar, one of the two lakes of Zamrud National Park in Siak.",
+      "credit": "Photo: Balai Besar Konservasi Sumber Daya Alam Riau, Public domain (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danau_Pulau_Besar_Taman_Nasional_Zamrud.jpg"
+    },
+    {
+      "filename": "pacu-jalur-kuantan-original.jpg",
+      "alt": "Aerial view of a long Pacu Jalur racing boat on the Kuantan river, the tradition held at Tepian Narosa.",
+      "credit": "Photo: Nocomentapapun, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacu_Jalur_culture.jpg"
+    },
+    {
+      "filename": "sungai-kampar-original.jpg",
+      "alt": "The Kampar River seen from the Pangkalan Kerinci Kampar Bridge in Pelalawan.",
+      "credit": "Photo: Firzafp, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampar_River_(view_from_Pangkalan_Kerinci_Kampar_Bridge)_-_Pelalawan,_RI.jpg"
+    },
+    {
+      "filename": "klenteng-ing-hok-kiong-original.jpg",
+      "alt": "Ing Hok Kiong Temple in the centre of Bagansiapiapi.",
+      "credit": "Photo: Anak Bagan, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inhokkiong_Temple.JPG"
+    },
+    {
+      "filename": "pulau-rupat-original.jpg",
+      "alt": "Aerial view of Rupat Island off the coast of Bengkalis Regency.",
+      "credit": "Photo: Slleong, CC0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupat_2.jpg"
+    },
+    {
+      "filename": "istana-sayap-pelalawan-original.jpg",
+      "alt": "The replica of Istana Sayap, the Pelalawan palace, in Pelalawan.",
+      "credit": "Photo: Hazen Lel, CC0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Istana_Sayap.jpg"
+    },
+    {
+      "filename": "masjid-agung-an-nur-original.jpg",
+      "alt": "Visitors flying kites on the lawn in front of An-Nur Grand Mosque in Pekanbaru.",
+      "credit": "Photo: D.W. Fisher-Freberg, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kite_flying_in_front_of_Masjid_Agung_An-Nur.JPG"
+    },
+    {
+      "filename": "tugu-zapin-original.jpg",
+      "alt": "The Tugu Zapin monument in Pekanbaru.",
+      "credit": "Photo: m syamsil, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patung_Seksi_depan_Gubernuran_-_panoramio.jpg"
+    },
+    {
+      "filename": "perpustakaan-soeman-hs-original.jpg",
+      "alt": "Architectural relief model of the Soeman Hs library building, displayed at the library.",
+      "credit": "Photo: Arie infinitum, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Relief_Perpustakaan_Soeman_HS.jpg"
+    },
+    {
+      "filename": "alam-mayang-original.jpg",
+      "alt": "Stone Moai-style head statues in the grounds of Alam Mayang, Pekanbaru.",
+      "credit": "Photo: Okutabia, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patung_batu_Moai.jpg"
+    },
+    {
+      "filename": "bagansiapiapi-original.webp",
+      "alt": "Bagansiapiapi"
+    },
+    {
+      "filename": "unnamed (2)-original.webp",
+      "alt": "Balai Adat Melayu Riau"
+    },
+    {
+      "filename": "museum-budaya-sejarah-siak-original.jpg",
+      "alt": "Museum Balai Rung Sri"
+    },
+    {
+      "filename": "13809741894-71573769535-img-20240315-wa0020-original.jpg",
+      "alt": "Bengkalis"
+    },
+    {
+      "filename": "unnamed-original.jpg",
+      "alt": "Bukit Rimbang"
+    },
+    {
+      "filename": "images (7)-original.jpg",
+      "alt": "Guruh Gemurai"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Rokan Hulu",
+      "slug": "rokan-hulu"
+    },
+    {
+      "name": "Pelalawan",
+      "slug": "pelalawan"
+    },
+    {
+      "name": "Dumai",
+      "slug": "dumai"
+    },
+    {
+      "name": "Bengkalis",
+      "slug": "bengkalis"
+    },
+    {
+      "name": "Kampar",
+      "slug": "kampar"
+    },
+    {
+      "name": "Siak",
+      "slug": "siak"
+    },
+    {
+      "name": "Pekanbaru",
+      "slug": "pekanbaru"
+    },
+    {
+      "name": "Kepulauan Meranti",
+      "slug": "kepulauan-meranti"
+    },
+    {
+      "name": "Rokan Hilir",
+      "slug": "rokan-hilir"
+    },
+    {
+      "name": "Kuantan Singingi",
+      "slug": "kuantan-singingi"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Recreation",
+      "slug": "recreation"
+    },
+    {
+      "name": "Nature",
+      "slug": "nature"
+    },
+    {
+      "name": "History",
+      "slug": "history"
+    },
+    {
+      "name": "Culture",
+      "slug": "culture"
+    }
+  ],
+  "activities": [
+    {
+      "name": "Nature & Outdoors",
+      "slug": "nature-outdoors",
+      "summary": "Parks, forests, rivers and open landscapes for slower, outdoor-minded trips.",
+      "description": "Parks, forests, rivers and open landscapes for slower, outdoor-minded trips. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 0,
+      "image": null
+    },
+    {
+      "name": "History & Heritage",
+      "slug": "history-heritage",
+      "summary": "Palaces, old quarters and landmarks that tell the story of Riau.",
+      "description": "Palaces, old quarters and landmarks that tell the story of Riau. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 10,
+      "image": null
+    },
+    {
+      "name": "Culture & Arts",
+      "slug": "culture-arts",
+      "summary": "Malay traditions, performances, crafts and living cultural spaces.",
+      "description": "Malay traditions, performances, crafts and living cultural spaces. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 20,
+      "image": null
+    },
+    {
+      "name": "Food & Culinary",
+      "slug": "food-culinary",
+      "summary": "Local flavours and eating places worth planning a stop around.",
+      "description": "Local flavours and eating places worth planning a stop around. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 30,
+      "image": null
+    },
+    {
+      "name": "Beaches & Islands",
+      "slug": "beaches-islands",
+      "summary": "Coastlines and island escapes along Riau's waters.",
+      "description": "Coastlines and island escapes along Riau's waters. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 40,
+      "image": null
+    },
+    {
+      "name": "Family & Recreation",
+      "slug": "family-recreation",
+      "summary": "Easygoing places for groups, children and a relaxed day out.",
+      "description": "Easygoing places for groups, children and a relaxed day out. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 50,
+      "image": null
+    },
+    {
+      "name": "Religious & Spiritual",
+      "slug": "religious-spiritual",
+      "summary": "Mosques and places of reflection to visit with respect.",
+      "description": "Mosques and places of reflection to visit with respect. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 60,
+      "image": null
+    },
+    {
+      "name": "Adventure",
+      "slug": "adventure",
+      "summary": "Active trips for travellers who want more than sightseeing.",
+      "description": "Active trips for travellers who want more than sightseeing. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 70,
+      "image": null
+    },
+    {
+      "name": "Waterways & Riverside",
+      "slug": "waterways-riverside",
+      "summary": "Experiences shaped by Riau's rivers and waterfront life.",
+      "description": "Experiences shaped by Riau's rivers and waterfront life. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 80,
+      "image": null
+    },
+    {
+      "name": "City & Shopping",
+      "slug": "city-shopping",
+      "summary": "Urban neighbourhoods, markets and city-centre outings.",
+      "description": "Urban neighbourhoods, markets and city-centre outings. This group is a proposed editorial theme; administrators can edit it in the Admin panel.",
+      "order": 90,
+      "image": null
+    }
+  ],
+  "destinations": [
+    {
+      "name": "ThemePark Asia Farm Hayday",
+      "slug": "themepark-asia-farm-hayday",
+      "summary": "Destinasi wisata keluarga di Pekanbaru dengan konsep taman rekreasi tematik, bangunan bergaya Eropa, spot foto menarik, serta berbagai aktivitas hiburan untuk pengunjung.",
+      "description": "Asia Farm Pekanbaru merupakan tempat wisata bertema yang menawarkan pengalaman rekreasi bagi keluarga, anak-anak, dan pengunjung yang ingin menikmati suasana unik sambil berfoto. Destinasi ini dikenal dengan area tematik yang terinspirasi dari suasana pedesaan dan bangunan bergaya Eropa, lengkap dengan beragam spot foto yang menarik.\n\nPengunjung dapat menjelajahi kawasan wisata, menikmati suasana taman, mengabadikan momen bersama keluarga atau teman, serta menikmati aktivitas rekreasi yang tersedia. Asia Farm Pekanbaru menjadi salah satu pilihan wisata untuk mengisi waktu luang dan menikmati pengalaman liburan yang berbeda di Kota Pekanbaru.",
+      "region": "pekanbaru",
+      "category": "recreation",
+      "image": "10e4d9c7-39dd-41df-9ac5-d9948bb3bf03-1723099526432-27ea8ff488c51485fbf5875ce60571c8-original.jpg",
+      "activities": [
+        "family-recreation"
+      ]
+    },
+    {
+      "name": "Sang Nila Utama Museum",
+      "slug": "sang-nila-utama",
+      "summary": "Start a journey into the traditions and cultural heritage of Riau.",
+      "description": "Start a journey into the traditions and cultural heritage of Riau. This sample travel-guide entry is a starting point for exploring Pekanbaru. Ask local hosts about the area’s stories, respect community customs, and plan your journey responsibly. Confirm access and visitor information with local sources before travelling.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "culture",
+      "image": "sang-nila-utama-original.jpg",
+      "activities": [
+        "history-heritage",
+        "culture-arts"
+      ]
+    },
+    {
+      "name": "Ulu Kasok",
+      "slug": "ulu-kasok",
+      "summary": "Take in green island scenery and wide reservoir views.",
+      "description": "Take in green island scenery and wide reservoir views. This sample travel-guide entry is a starting point for exploring Kampar. Ask local hosts about the area’s stories, respect community customs, and plan your journey responsibly. Confirm access and visitor information with local sources before travelling.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kampar",
+      "category": "nature",
+      "image": "ulu-kasok-original.jpg",
+      "activities": [
+        "nature-outdoors",
+        "waterways-riverside"
+      ]
+    },
+    {
+      "name": "Rupat Island",
+      "slug": "rupat-island",
+      "summary": "Find a slower rhythm along the coast and discover island life.",
+      "description": "Find a slower rhythm along the coast and discover island life. This sample travel-guide entry is a starting point for exploring Bengkalis. Ask local hosts about the area’s stories, respect community customs, and plan your journey responsibly. Confirm access and visitor information with local sources before travelling.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "bengkalis",
+      "category": "recreation",
+      "image": "pulau-rupat-original.jpg",
+      "activities": [
+        "beaches-islands",
+        "nature-outdoors"
+      ]
+    },
+    {
+      "name": "Kampar River",
+      "slug": "kampar-river",
+      "summary": "Follow the river landscapes that connect communities across Riau.",
+      "description": "Follow the river landscapes that connect communities across Riau. This sample travel-guide entry is a starting point for exploring Kampar. Ask local hosts about the area’s stories, respect community customs, and plan your journey responsibly. Confirm access and visitor information with local sources before travelling.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kampar",
+      "category": "nature",
+      "image": "sungai-kampar-original.jpg",
+      "activities": [
+        "waterways-riverside",
+        "nature-outdoors",
+        "adventure"
+      ]
+    },
+    {
+      "name": "Siak Sri Indrapura Palace",
+      "slug": "siak-palace",
+      "summary": "Explore the stories of the Siak Sultanate and Riau’s royal heritage.",
+      "description": "Explore the stories of the Siak Sultanate and Riau’s royal heritage. This sample travel-guide entry is a starting point for exploring Siak. Ask local hosts about the area’s stories, respect community customs, and plan your journey responsibly. Confirm access and visitor information with local sources before travelling.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "siak",
+      "category": "history",
+      "image": "siak-palace-original.jpg",
+      "activities": [
+        "history-heritage",
+        "culture-arts",
+        "waterways-riverside"
+      ]
+    },
+    {
+      "name": "An-Nur Grand Mosque",
+      "slug": "an-nur",
+      "summary": "Discover Malay-inspired architecture and a peaceful side of the city.",
+      "description": "Discover Malay-inspired architecture and a peaceful side of the city. This sample travel-guide entry is a starting point for exploring Pekanbaru. Ask local hosts about the area’s stories, respect community customs, and plan your journey responsibly. Confirm access and visitor information with local sources before travelling.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "culture",
+      "image": "masjid-agung-an-nur-original.jpg",
+      "activities": [
+        "religious-spiritual",
+        "culture-arts",
+        "city-shopping"
+      ],
+      "address": "Jl. Hangtuah, Sumahilang, Pekanbaru Kota, Kota Pekanbaru, Riau 28156, Indonesia",
+      "latitude": 0.5267039252159743,
+      "longitude": 101.45166324038993,
+      "hours": "Open 24 hours",
+      "fee": "Free"
+    },
+    {
+      "name": "Alam Mayang Pekanbaru",
+      "slug": "alam-mayang",
+      "summary": "A family recreation park in Pekanbaru with green grounds for a relaxed day out.",
+      "description": "Alam Mayang is a recreation park in Pekanbaru that families and school groups choose for an easy day out of the city. It suits visitors who want open green space and leisure activities without leaving the provincial capital.\n\nThe list of attractions, opening times and ticket prices can change, so check them with the operator before you go.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "recreation",
+      "image": "alam-mayang-original.jpg",
+      "activities": [
+        "family-recreation",
+        "nature-outdoors"
+      ],
+      "address": "FGW2+46 Kelurahan Tangkerang Timur, Pekanbaru City, Riau, Indonesia",
+      "latitude": 0.4955560476074506,
+      "longitude": 101.50106378225169,
+      "hours": "7:15 am–6 pm",
+      "fee": "4-20K IDR"
+    },
+    {
+      "name": "Masjid Raya Senapelan",
+      "slug": "masjid-raya-senapelan",
+      "summary": "One of the oldest mosques in Pekanbaru, tied to the early history of the city.",
+      "description": "Masjid Raya Senapelan, also called the Masjid Raya Pekanbaru, stands in the Senapelan area, where the settlement that became Pekanbaru first took shape. It is a place to see how Islam and the Siak Sultanate shaped the city's early development.\n\nVisitors should dress modestly and respect prayer times.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "history",
+      "image": null,
+      "activities": [
+        "religious-spiritual",
+        "history-heritage"
+      ]
+    },
+    {
+      "name": "Marhum Pekan Tomb",
+      "slug": "makam-marhum-pekan",
+      "summary": "A historic tomb complex in Pekanbaru linked to the Siak Sultanate.",
+      "description": "The Marhum Pekan tomb is a historic burial site in Pekanbaru connected to the Siak Sultanate and to the early settlement of Senapelan. It is a quiet stop for visitors interested in the royal history behind the provincial capital.\n\nObserve local customs for cemeteries and ask permission before taking photographs.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "history",
+      "image": "makam-marhum-pekan-original.jpg",
+      "activities": [
+        "history-heritage",
+        "religious-spiritual"
+      ]
+    },
+    {
+      "name": "Pasar Bawah Pekanbaru",
+      "slug": "pasar-bawah-pekanbaru",
+      "summary": "A traditional market area in old Pekanbaru, close to the Siak River.",
+      "description": "Pasar Bawah is a traditional market area in the older part of Pekanbaru, near the Siak River where the town grew as a trading point. It is a good place to see everyday commerce, local snacks and goods, and the older streets of the city.\n\nProducts, stalls and trading hours vary from day to day.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "culture",
+      "image": null,
+      "activities": [
+        "city-shopping",
+        "food-culinary",
+        "culture-arts"
+      ]
+    },
+    {
+      "name": "Tugu Zapin",
+      "slug": "tugu-zapin",
+      "summary": "A city landmark in Pekanbaru that references the Malay Zapin dance.",
+      "description": "Tugu Zapin is a monument in Pekanbaru that nods to Zapin, a Malay dance tradition performed across Riau. It works as a photo stop and an orientation point when exploring the city centre.\n\nIt pairs well with a visit to the nearby cultural venues in the city.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "culture",
+      "image": "tugu-zapin-original.jpg",
+      "activities": [
+        "city-shopping",
+        "culture-arts"
+      ]
+    },
+    {
+      "name": "Mal SKA Pekanbaru",
+      "slug": "mal-ska-pekanbaru",
+      "summary": "A large shopping mall in Pekanbaru for shopping, dining and an air-conditioned break.",
+      "description": "Mal SKA is one of the shopping centres in Pekanbaru. Travellers use it for shopping, meals and entertainment, especially when the weather is hot or wet.\n\nStores and tenants change over time, so confirm what is open on the day you visit.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "recreation",
+      "image": "mal-ska-pekanbaru-original.jpg",
+      "activities": [
+        "city-shopping",
+        "family-recreation"
+      ]
+    },
+    {
+      "name": "Mal Ciputra Seraya Pekanbaru",
+      "slug": "mal-ciputra-seraya",
+      "summary": "A modern shopping and leisure mall in the heart of Pekanbaru.",
+      "description": "Mal Ciputra Seraya is another of Pekanbaru's modern malls, popular for shopping, dining and family outings in the city.\n\nCheck the current list of stores and facilities before visiting.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "recreation",
+      "image": null,
+      "activities": [
+        "city-shopping",
+        "family-recreation"
+      ]
+    },
+    {
+      "name": "Anjung Seni Idrus Tintin",
+      "slug": "anjung-seni-idrus-tintin",
+      "summary": "Pekanbaru's performing-arts venue named after the Riau poet and playwright Idrus Tintin.",
+      "description": "Anjung Seni Idrus Tintin is a performing-arts venue in Pekanbaru, named after Idrus Tintin, a figure of Riau literature and theatre. Malay music, dance and theatre performances are staged in the Taman Budaya area.\n\nPerformances follow an event calendar, so look up what is on before you plan a visit.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "culture",
+      "image": "anjung-seni-idrus-tintin-original.jpg",
+      "activities": [
+        "culture-arts",
+        "city-shopping"
+      ],
+      "address": "FFH4+59R, Tangkerang Selatan, Jalan Jenderal Sudirman, Simpang Tiga, Bukit Raya, Simpang Tiga, Bukit Raya, Kota Pekanbaru, Riau 28288, Indonesia",
+      "latitude": 0.4782378725023771,
+      "longitude": 101.45573564712119,
+      "hours": "8 am–4 pm",
+      "fee": "Free"
+    },
+    {
+      "name": "Balai Adat Melayu Riau",
+      "slug": "balai-adat-melayu-riau",
+      "summary": "The Malay customary hall in Pekanbaru, built in a traditional Riau Malay style.",
+      "description": "Balai Adat Melayu Riau is the home of the Riau Malay customary institution in Pekanbaru. Its architecture follows traditional Malay design and gives visitors an introduction to Riau's adat, or customary law and traditions.\n\nAccess for visitors depends on events and the institution's own schedule.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "culture",
+      "image": "unnamed (2)-original.webp",
+      "activities": [
+        "culture-arts"
+      ],
+      "address": "Jl. Diponegoro, Suka Mulia, Sail, Kota Pekanbaru, Riau 28127, Indonesia",
+      "latitude": 0.5150900403165515,
+      "longitude": 101.45363977051382,
+      "hours": "9 am–5 pm",
+      "fee": "Free"
+    },
+    {
+      "name": "Soeman Hs Library",
+      "slug": "perpustakaan-soeman-hs",
+      "summary": "A Pekanbaru library whose building is shaped like stacked books, named for the author Soeman Hs.",
+      "description": "The Soeman Hs regional library in Pekanbaru is known for an unusual building that resembles stacked books. It is named after Soeman Hs, a writer from Riau. Families, students and architecture fans visit to see the building and the reading spaces.\n\nVisitor rules and opening times are set by the library.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pekanbaru",
+      "category": "culture",
+      "image": "perpustakaan-soeman-hs-original.jpg",
+      "activities": [
+        "city-shopping",
+        "family-recreation",
+        "culture-arts"
+      ]
+    },
+    {
+      "name": "Balai Kerapatan Tinggi Siak",
+      "slug": "balai-kerapatan-tinggi-siak",
+      "summary": "A historic hall in Siak Sri Indrapura where the sultanate's council once met.",
+      "description": "Balai Kerapatan Tinggi is a historic building in Siak Sri Indrapura associated with the sultanate's court and council. It forms part of the royal heritage district together with the palace.\n\nIt is easy to visit on the same day as the Siak palace.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "siak",
+      "category": "history",
+      "image": "museum-budaya-sejarah-siak-original.jpg",
+      "activities": [
+        "history-heritage"
+      ],
+      "address": "Q2WV+MXV, Kampung Dalam, Siak, Siak Regency, Riau 28773, Indonesia",
+      "latitude": 0.7969122439764357,
+      "longitude": 102.04445788512494,
+      "hours": "8 am–4 pm",
+      "fee": "Free"
+    },
+    {
+      "name": "Syahabuddin Mosque, Siak",
+      "slug": "masjid-syahabuddin-siak",
+      "summary": "The royal mosque of the Siak Sultanate in Siak Sri Indrapura.",
+      "description": "Masjid Syahabuddin is the royal mosque of the Siak Sultanate. It is part of the Siak heritage district and reflects the long Malay-Islamic history of the town.\n\nVisitors should dress modestly and respect prayer times.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "siak",
+      "category": "history",
+      "image": "masjid-syahabuddin-siak-original.jpg",
+      "activities": [
+        "religious-spiritual",
+        "history-heritage",
+        "culture-arts"
+      ]
+    },
+    {
+      "name": "Tomb of Sultan Syarif Kasim II",
+      "slug": "makam-sultan-syarif-kasim-ii",
+      "summary": "The tomb of Siak's last sultan, Sultan Syarif Kasim II, an Indonesian National Hero.",
+      "description": "Sultan Syarif Kasim II was the last sultan of Siak and is recognised as a National Hero of Indonesia. His tomb in Siak Sri Indrapura is visited by people interested in the sultanate and in the region's role in Indonesia's independence.\n\nObserve local customs for cemeteries.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "siak",
+      "category": "history",
+      "image": null,
+      "activities": [
+        "history-heritage",
+        "religious-spiritual"
+      ]
+    },
+    {
+      "name": "Tengku Agung Sultanah Latifah Bridge",
+      "slug": "jembatan-tengku-agung-sultanah-latifah",
+      "summary": "The bridge across the Siak River at Siak Sri Indrapura, a favourite view over the river.",
+      "description": "The Tengku Agung Sultanah Latifah Bridge crosses the Siak River at Siak Sri Indrapura. It is a modern landmark that gives wide views of the river and the town, and a popular place for an evening walk.\n\nTake care around traffic when stopping for photographs.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "siak",
+      "category": "recreation",
+      "image": "jembatan-tengku-agung-sultanah-latifah-original.jpg",
+      "activities": [
+        "waterways-riverside",
+        "city-shopping"
+      ]
+    },
+    {
+      "name": "Tangsi Belanda Siak",
+      "slug": "tangsi-belanda-siak",
+      "summary": "Colonial-era barracks in Siak Sri Indrapura, part of the town's layered history.",
+      "description": "The Tangsi Belanda in Siak Sri Indrapura is a building from the Dutch colonial period. It adds another chapter to the town's history alongside the Malay royal buildings.\n\nCheck whether the building is open to visitors and whether guides are available.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "siak",
+      "category": "history",
+      "image": "tangsi-belanda-siak-original.jpg",
+      "activities": [
+        "history-heritage"
+      ]
+    },
+    {
+      "name": "Zamrud National Park",
+      "slug": "taman-nasional-zamrud",
+      "summary": "A peat-swamp national park in Siak with forest, lakes and rich wetland wildlife.",
+      "description": "Zamrud National Park protects a stretch of peat-swamp forest and lakes in Siak. It is valued for its wetland ecosystem and for the birds and other wildlife that depend on it.\n\nAccess is regulated; arrange visits through the park authority or a licensed guide and follow their safety advice.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "siak",
+      "category": "nature",
+      "image": "taman-nasional-zamrud-original.jpg",
+      "activities": [
+        "nature-outdoors",
+        "adventure",
+        "waterways-riverside"
+      ]
+    },
+    {
+      "name": "Siak River at Siak Sri Indrapura",
+      "slug": "sungai-siak-siak-sri-indrapura",
+      "summary": "The Siak River, the waterway on which the Siak Sultanate's capital grew.",
+      "description": "The Siak River is one of the main rivers of Riau, and Siak Sri Indrapura sits on its bank. A walk along the riverside shows how the palace and heritage buildings face the water that was once the main route for trade and travel.\n\nBoat services on the river vary, so ask locally.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "siak",
+      "category": "nature",
+      "image": "sungai-siak-siak-sri-indrapura-original.jpg",
+      "activities": [
+        "waterways-riverside"
+      ]
+    },
+    {
+      "name": "Muara Takus Temple",
+      "slug": "candi-muara-takus",
+      "summary": "The ancient Buddhist temple complex in Kampar, one of Riau's most important archaeological sites.",
+      "description": "Muara Takus is an ancient temple complex in the XIII Koto Kampar area of Kampar, built in brick and stone and regarded as one of the oldest Buddhist remains in Sumatra. It is a key site for anyone interested in the early history of the region.\n\nThe complex is a long drive from Pekanbaru, so plan the journey in advance.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kampar",
+      "category": "history",
+      "image": "candi-muara-takus-original.jpg",
+      "activities": [
+        "history-heritage",
+        "religious-spiritual",
+        "culture-arts"
+      ]
+    },
+    {
+      "name": "Koto Panjang Reservoir",
+      "slug": "waduk-koto-panjang",
+      "summary": "A large reservoir in Kampar with open water, green hills and quiet shores.",
+      "description": "The Koto Panjang Reservoir was created for the Koto Panjang hydropower project in Kampar. Its wide waters, islands and shoreline make a scenic place for a day trip from Pekanbaru.\n\nSwimming and boating conditions vary; ask locally about safety.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kampar",
+      "category": "nature",
+      "image": "waduk-koto-panjang-original.jpg",
+      "activities": [
+        "nature-outdoors",
+        "waterways-riverside",
+        "family-recreation"
+      ]
+    },
+    {
+      "name": "Kampung Patin Koto Masjid",
+      "slug": "kampung-patin-koto-masjid",
+      "summary": "A river village in Kampar known for patin catfish farming and local cooking.",
+      "description": "Kampung Patin Koto Masjid, in the XIII Koto Kampar area, is known for patin, the freshwater catfish that features in many Riau dishes. Visitors can learn how the fish are raised and try patin cooked in local styles.\n\nWhat is on offer depends on the village and the season.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kampar",
+      "category": "culture",
+      "image": null,
+      "activities": [
+        "food-culinary",
+        "culture-arts",
+        "waterways-riverside"
+      ]
+    },
+    {
+      "name": "Bukit Rimbang Bukit Baling Wildlife Reserve",
+      "slug": "suaka-margasatwa-bukit-baling",
+      "summary": "A forested wildlife reserve in Kampar with the Subayang River and traditional villages.",
+      "description": "Bukit Rimbang Bukit Baling is a wildlife reserve in Kampar Kiri Hulu covering hill forest and the Subayang River, with villages along the water. It appeals to travellers who want river journeys and forest scenery away from the cities.\n\nTravel is usually by river boat; arrange it with local guides and check river conditions first.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kampar",
+      "category": "nature",
+      "image": "unnamed-original.jpg",
+      "activities": [
+        "nature-outdoors",
+        "adventure",
+        "waterways-riverside"
+      ],
+      "address": "Unnamed Road, Gema, Kec. Kampar Kiri Hulu, Kabupaten Kampar, Riau 28471, Indonesia",
+      "latitude": -0.15450713593317975,
+      "longitude": 101.07606247421285,
+      "hours": "24 hours",
+      "fee": "100-800K IDR/person"
+    },
+    {
+      "name": "Bono Tidal Wave",
+      "slug": "gelombang-bono",
+      "summary": "The Bono tidal bore on the Kampar River, a natural wave watched and surfed by visitors.",
+      "description": "The Bono is a tidal bore that travels up the Kampar River from the Teluk Meranti area of Pelalawan. It is one of Riau's best-known natural attractions and draws spectators and experienced surfers.\n\nThe wave is strongest at certain tides and times of year, and it is dangerous. Watch from a safe place and follow local guidance.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pelalawan",
+      "category": "nature",
+      "image": "gelombang-bono-original.jpg",
+      "activities": [
+        "adventure",
+        "waterways-riverside",
+        "nature-outdoors"
+      ],
+      "address": "Tlk, Tlk. Meranti, Kec. Tlk. Meranti, Kabupaten Pelalawan, Riau 28353, Indonesia",
+      "latitude": 0.1626194114575095,
+      "longitude": 102.57254493382013,
+      "hours": "24 hours",
+      "fee": "25-200K IDR"
+    },
+    {
+      "name": "Tesso Nilo National Park",
+      "slug": "taman-nasional-tesso-nilo",
+      "summary": "A lowland rainforest national park in Riau, known as habitat for the Sumatran elephant.",
+      "description": "Tesso Nilo National Park protects one of the remaining blocks of lowland rainforest in Sumatra and is known for its biodiversity, including Sumatran elephants. It is a destination for nature and conservation travellers.\n\nVisit with a licensed guide or an organised programme and follow the park's rules.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pelalawan",
+      "category": "nature",
+      "image": "taman-nasional-tesso-nilo-original.jpg",
+      "activities": [
+        "nature-outdoors",
+        "adventure"
+      ]
+    },
+    {
+      "name": "Istana Sayap Pelalawan",
+      "slug": "istana-sayap-pelalawan",
+      "summary": "A replica palace in Pelalawan that recalls the history of the Pelalawan Malay kingdom.",
+      "description": "Istana Sayap Pelalawan stands in Pelalawan and keeps alive the memory of the Pelalawan Malay kingdom. It offers an introduction to the traditions and royal heritage of the area.\n\nAsk locally about access and any displays inside.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "pelalawan",
+      "category": "history",
+      "image": "istana-sayap-pelalawan-original.jpg",
+      "activities": [
+        "history-heritage",
+        "culture-arts"
+      ],
+      "address": "C3WV+7XG, Pelalawan, Pelalawan Regency, Riau 28353, Indonesia",
+      "latitude": 0.4458859059669287,
+      "longitude": 102.09577562032635,
+      "hours": "8 am - 5 pm",
+      "fee": "Free"
+    },
+    {
+      "name": "Purnama Beach, Dumai",
+      "slug": "pantai-purnama-dumai",
+      "summary": "A seaside spot in Dumai on the Strait of Malacca coast, popular for evening strolls.",
+      "description": "Pantai Purnama is a beach on the Dumai coast facing the Strait of Malacca. Locals come for the sea air, sunsets and relaxed evenings.\n\nSwimming conditions and facilities vary; check locally.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "dumai",
+      "category": "recreation",
+      "image": null,
+      "activities": [
+        "beaches-islands",
+        "family-recreation"
+      ]
+    },
+    {
+      "name": "Pelintung Beach, Dumai",
+      "slug": "pantai-pelintung-dumai",
+      "summary": "A long coastal beach in Dumai that suits a day by the sea.",
+      "description": "Pantai Pelintung is on the coast of Dumai and is one of the city's beach destinations. It is a place to enjoy the shoreline away from the port and city centre.\n\nCheck local conditions before swimming.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "dumai",
+      "category": "nature",
+      "image": null,
+      "activities": [
+        "beaches-islands",
+        "family-recreation",
+        "nature-outdoors"
+      ]
+    },
+    {
+      "name": "Tanjung Medang Beach",
+      "slug": "pantai-tanjung-medang",
+      "summary": "A beach on Rupat Island in Bengkalis, reached by sea crossing from the mainland.",
+      "description": "Tanjung Medang is a coastal area on Rupat Island, in Bengkalis Regency, facing the Strait of Malacca. It is part of the island's beach scenery and suits visitors who want a quiet coast.\n\nCrossings and conditions depend on the sea and the ferry schedule.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "bengkalis",
+      "category": "nature",
+      "image": null,
+      "activities": [
+        "beaches-islands",
+        "nature-outdoors"
+      ]
+    },
+    {
+      "name": "Bengkalis Town",
+      "slug": "kota-bengkalis",
+      "summary": "The town of Bengkalis, associated with the terubuk fish and the local Malay coastal culture.",
+      "description": "Bengkalis is a coastal Malay town on Bengkalis Island. It is linked in local culture to terubuk, a fish regarded as an emblem of the area, and to the island's way of life.\n\nAsk locally for places to eat and for the best time to visit.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "bengkalis",
+      "category": "culture",
+      "image": "13809741894-71573769535-img-20240315-wa0020-original.jpg",
+      "activities": [
+        "food-culinary",
+        "city-shopping",
+        "culture-arts"
+      ],
+      "address": "Bengkalis Regency, Riau, Indonesia",
+      "latitude": 1.47212771977811,
+      "longitude": 102.11493875740517,
+      "hours": "24 hours",
+      "fee": "Free"
+    },
+    {
+      "name": "Selatpanjang Old Town",
+      "slug": "kota-selatpanjang",
+      "summary": "A waterfront town in Kepulauan Meranti known for its Chinese-Malay heritage and sago.",
+      "description": "Selatpanjang is the main town of Kepulauan Meranti. It is known for its mix of Malay and Chinese heritage, older shophouses and temples, and for sago, the starch that is central to the local food.\n\nThe town is reached by boat; check ferry timetables.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kepulauan-meranti",
+      "category": "culture",
+      "image": null,
+      "activities": [
+        "culture-arts",
+        "food-culinary",
+        "history-heritage",
+        "city-shopping"
+      ]
+    },
+    {
+      "name": "Ing Hok Kiong Temple, Bagansiapiapi",
+      "slug": "klenteng-ing-hok-kiong",
+      "summary": "A Chinese temple in Bagansiapiapi, centre of the annual Bakar Tongkang festival.",
+      "description": "Ing Hok Kiong is a Chinese temple in Bagansiapiapi, Rokan Hilir. It is at the centre of the Bakar Tongkang festival, in which a ship replica is burned in a ceremony tied to the town's migration history.\n\nFestival dates follow the lunar calendar; check them in advance.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "rokan-hilir",
+      "category": "culture",
+      "image": "klenteng-ing-hok-kiong-original.jpg",
+      "activities": [
+        "religious-spiritual",
+        "culture-arts",
+        "history-heritage"
+      ],
+      "address": "5R65+C68, Jl. Aman, Bagan Kota, Kec. Bangko, Kabupaten Rokan Hilir, Riau 28912, Indonesia",
+      "latitude": 2.1612660570103857,
+      "longitude": 100.80923038119283,
+      "hours": "8am - 3pm",
+      "fee": "Free"
+    },
+    {
+      "name": "Bagansiapiapi Town",
+      "slug": "bagansiapiapi",
+      "summary": "A coastal town in Rokan Hilir with a long history as a fishing port.",
+      "description": "Bagansiapiapi is a coastal town in Rokan Hilir with a long connection to fishing and the sea, and a lasting Chinese-Indonesian community. Seafood and local snacks are part of the visit.\n\nWhat is available varies with the catch and the season.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "rokan-hilir",
+      "category": "culture",
+      "image": "bagansiapiapi-original.webp",
+      "activities": [
+        "food-culinary",
+        "culture-arts"
+      ],
+      "address": "Bagansiapiapi Bagan Timur Bangko\nRokan Hilir Regency, Riau",
+      "latitude": 2.1584419586779693,
+      "longitude": 100.8181311315419,
+      "hours": "24 hours",
+      "fee": "Free"
+    },
+    {
+      "name": "Jemur Island",
+      "slug": "pulau-jemur",
+      "summary": "A remote island off Rokan Hilir for people who want a far-from-everything sea trip.",
+      "description": "Pulau Jemur is a small island off the coast of Rokan Hilir, reached by boat. It attracts travellers looking for a remote marine setting.\n\nThe crossing depends on sea conditions and has to be arranged with local boat operators.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "rokan-hilir",
+      "category": "nature",
+      "image": null,
+      "activities": [
+        "beaches-islands",
+        "adventure",
+        "nature-outdoors"
+      ]
+    },
+    {
+      "name": "Tepian Narosa, Teluk Kuantan",
+      "slug": "pacu-jalur-tepian-narosa",
+      "summary": "The riverbank in Teluk Kuantan where the Pacu Jalur traditional boat race is held.",
+      "description": "Tepian Narosa is a stretch of the Kuantan River at Teluk Kuantan, the main venue of Pacu Jalur, a traditional race of long, narrow boats crewed by dozens of paddlers. The race is one of Riau's best-known cultural events.\n\nThe race happens on a fixed annual schedule; outside it the riverside is quiet.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kuantan-singingi",
+      "category": "culture",
+      "image": "pacu-jalur-kuantan-original.jpg",
+      "activities": [
+        "culture-arts",
+        "waterways-riverside"
+      ]
+    },
+    {
+      "name": "Guruh Gemurai Waterfall",
+      "slug": "air-terjun-guruh-gemurai",
+      "summary": "A waterfall in Kuantan Singingi set in forest, for walkers and nature lovers.",
+      "description": "Air Terjun Guruh Gemurai is a waterfall in Kuantan Singingi surrounded by forest. It is a destination for people who like walking to a natural water feature.\n\nTrails and water levels change with the weather; check conditions before going.",
+      "informationNote": "Sample editorial content, not official tourism information. Illustrative photography, not verified destination photography. Confirm all visitor details before travelling.",
+      "region": "kuantan-singingi",
+      "category": "nature",
+      "image": "images (7)-original.jpg",
+      "activities": [
+        "nature-outdoors",
+        "adventure"
+      ],
+      "address": "8C9M+RFX, Koto Lubuk Jambi, Kuantan Mudik, Kuantan Singingi Regency, Riau 29565, Indonesia",
+      "latitude": -0.6802368061914799,
+      "longitude": 101.43441261284849
+    }
+  ],
+  "posts": [],
+  "home": {
+    "hero": "hero-original.jpg",
+    "city": "city-original.jpg",
+    "mosque": "city-original.jpg",
+    "highlands": "highlands-original.jpg",
+    "highlights": [
+      {
+        "image": "city-original.jpg",
+        "month": "City Heritage",
+        "place": "Pekanbaru"
+      },
+      {
+        "image": "siak-palace-original.jpg",
+        "month": "Royal Siak",
+        "place": "Siak"
+      },
+      {
+        "image": "gelombang-bono-original.jpg",
+        "month": "River Adventure",
+        "place": "Kampar"
+      },
+      {
+        "image": "coast-original.jpg",
+        "month": "Coastal Escape",
+        "place": "Dumai"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "slug": "pacu-jalur-2026-gotong-royong",
+      "featured": true,
+      "category": "culture",
+      "title": "Pacu Jalur 2026: Lomba Dayung yang Merawat Gotong Royong",
+      "summary": "Festival Pacu Jalur Tradisional 2026 berlangsung 19–23 Agustus di Tepian Narosa, Teluk Kuantan. Selain adu cepat perahu kayu gelondongan, pacu jalur dipandang sebagai identitas budaya dan perekat silaturahmi. Pemerintah Kuansing berharap kawasannya ditetapkan sebagai Kawasan Strategis Pariwisata Nasional.",
+      "originalTitle": "Perahu kayu gelondongan dan tari togak yang menjaga tradisi gotong royong",
+      "sourceName": "ANTARA News Riau",
+      "sourceUrl": "https://riau.antaranews.com/berita/451279/perahu-kayu-gelondongan-dan-tari-togak-yang-menjaga-tradisi-gotong-royong",
+      "publishedOn": "2026-08-22",
+      "image": "story-pacu-jalur-kuansing.jpg",
+      "imageAlt": "Pacu Jalur, lomba dayung perahu panjang tradisional masyarakat Kuantan Singingi, Riau",
+      "imageCredit": "Foto: Nocomentapapun, CC BY-SA 4.0, Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Culture_Pacu_Jalur_Kuansing.jpg"
+    },
+    {
+      "slug": "lima-agenda-budaya-riau-ken-2026",
+      "featured": false,
+      "category": "events",
+      "title": "Lima Agenda Budaya Riau di Kalender Nasional 2026",
+      "summary": "Lima acara Riau masuk Karisma Event Nusantara 2026: Festival Perang Air di Meranti, Pacu Jalur di Kuantan Singingi, Subayang Festival di Kampar, Bakar Tongkang di Rokan Hilir, dan Kenduri Riau di Pekanbaru. Dinas Pariwisata mengingatkan agar kualitas penyelenggaraan terus dijaga.",
+      "originalTitle": "Lima acara wisata budaya di Riau masuk KEN 2026, apa saja?",
+      "sourceName": "ANTARA News Riau",
+      "sourceUrl": "https://riau.antaranews.com/berita/435170/lima-acara-wisata-budaya-di-riau-masuk-ken-2026-apa-saja",
+      "publishedOn": "2026-01-29",
+      "image": "story-bakar-tongkang-rokan-hilir.jpg",
+      "imageAlt": "Perayaan pembakaran tongkang (Bakar Tongkang) di Bagansiapiapi, Rokan Hilir",
+      "imageCredit": "Foto: Agustinuselwan, CC BY-SA 4.0, Wikimedia Commons (prosesi Bakar Tongkang, salah satu dari lima acara)",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Bakar_tongkang_prosesi.jpg"
+    },
+    {
+      "slug": "candi-muara-takus-jalur-wisata-sejarah",
+      "featured": false,
+      "category": "destinations",
+      "title": "Candi Muara Takus Disiapkan Jadi Simpul Wisata Sejarah",
+      "summary": "Pengembangan kawasan Candi Muara Takus di Kampar diarahkan tidak hanya menjaga situs cagar budaya, tetapi juga terhubung dengan destinasi sejarah lain, termasuk di Rokan Hulu. Menurut Sekda Riau, perjalanan dari Pekanbaru kini lebih singkat berkat jalan tol.",
+      "originalTitle": "Candi Muara Takus Bakal Terkoneksi Jalur Wisata Sejarah Terpadu di Riau",
+      "sourceName": "Dinas Pariwisata Provinsi Riau",
+      "sourceUrl": "https://pariwisata.riau.go.id/berita/32/candi-muara-takus-bakal-terkoneksi-jalur-wisata-sejarah-terpadu-di-riau",
+      "publishedOn": "2026-10-19",
+      "image": "candi-muara-takus-original.jpg",
+      "imageAlt": "Candi Muara Takus di Kampar, Riau",
+      "imageCredit": "Foto: Anandajoti Bhikkhu, CC BY 2.0, Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:003_Site_from_South-West_(38244920665).jpg"
+    },
+    {
+      "slug": "menginap-bersama-gajah-tesso-nilo",
+      "featured": false,
+      "category": "nature",
+      "title": "Menginap Bersama Gajah di Tesso Nilo",
+      "summary": "Kompas.com mengulas Camp Flying Squad di Taman Nasional Tesso Nilo, Pelalawan, pusat konservasi gajah sumatera. Pengunjung bisa memandikan dan memberi makan gajah, menyusuri jungle track, lalu bermalam. Perjalanan dari Pekanbaru memakan waktu sekitar empat setengah jam.",
+      "originalTitle": "Wisata Gajah Sumatera di Tesso Nilo Riau, Ini Harga dan Paket Open Trip Camp Flying Squad",
+      "sourceName": "Kompas.com",
+      "sourceUrl": "https://regional.kompas.com/read/2026/02/10/152058978/wisata-gajah-sumatera-di-tesso-nilo-riau-ini-harga-dan-paket-open-trip-camp",
+      "publishedOn": "2026-02-10",
+      "image": "taman-nasional-tesso-nilo-original.jpg",
+      "imageAlt": "Menyusuri Taman Nasional Tesso Nilo bersama gajah",
+      "imageCredit": "Foto: A. C. Shapiro, CC BY 2.0, Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tesso_Nilo_2009.jpg"
+    },
+    {
+      "slug": "perahu-beganduang-sertifikat-kik",
+      "featured": false,
+      "category": "culture",
+      "title": "Perahu Beganduang Kini Tercatat sebagai Kekayaan Budaya Komunal",
+      "summary": "Seni budaya Perahu Beganduang dari Kuantan Singingi menerima sertifikat Kekayaan Intelektual Komunal dari Kanwil Kemenkum Riau pada 18 Mei 2026. Pemerintah daerah berharap pencatatan ini membuat tradisi tersebut lebih dikenal dan terus diwariskan.",
+      "originalTitle": "Seni budaya Perahu Beganduang raih sertifikat KIK",
+      "sourceName": "ANTARA News Riau",
+      "sourceUrl": "https://riau.antaranews.com/berita/444105/seni-budaya-perahu-beganduang-raih-sertifikat-kik",
+      "publishedOn": "2026-05-19",
+      "image": "story-festival-perahu-baganduang.jpg",
+      "imageAlt": "Perahu Baganduang, perahu tradisional dari beberapa sampan yang disatukan, pada festival di Kuantan Singingi",
+      "imageCredit": "Foto: Afrianto silalahi, CC BY-SA 4.0, Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Festival_Perahu_Baganduang.jpg"
+    },
+    {
+      "slug": "kampung-patin-koto-masjid-festival",
+      "featured": false,
+      "category": "culinary",
+      "title": "Kampung Patin Koto Masjid Bidik Panggung Nasional",
+      "summary": "Desa Wisata Kampung Patin di Koto Masjid, Kampar, memiliki kawasan wisata sekitar 425 hektare, 150 hektare di antaranya kolam ikan patin. Festivalnya direncanakan 20–21 November 2026 dan diusulkan masuk Karisma Event Nusantara.",
+      "originalTitle": "Ramaikan festival Kampung Patin Hendry Munief ajak menteri pariwisata",
+      "sourceName": "ANTARA News Riau",
+      "sourceUrl": "https://riau.antaranews.com/berita/453899/ramaikan-festival-kampung-patin-hendry-munief-ajak-menteri-pariwisata",
+      "publishedOn": "2026-09-28",
+      "image": "story-ikan-patin-kuah-tempoyak.jpg",
+      "imageAlt": "Ikan patin dalam kuah tempoyak (foto ilustrasi hidangan patin)",
+      "imageCredit": "Foto ilustrasi hidangan patin (difoto di Palembang): Gunawan Kartapranata, CC BY-SA 4.0, Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tempoyak_Ikan_Patin_1.JPG"
+    },
+    {
+      "slug": "siak-wajah-budaya-melayu",
+      "featured": false,
+      "category": "destinations",
+      "title": "Siak dan Peluang Menjadi Wajah Budaya Melayu",
+      "summary": "Anggota DPR RI Hendry Munief menilai Kota Siak layak menjadi ikon wisata budaya Melayu Indonesia karena warisan kesultanan, istana bersejarah, dan budaya yang masih hidup. Ia mendorong anak muda Siak menjadi kreator konten dan duta digital budaya.",
+      "originalTitle": "Hendry Munief: Siak Layak Jadi Ikon Wisata Budaya Melayu Indonesia",
+      "sourceName": "ANTARA News Riau",
+      "sourceUrl": "https://riau.antaranews.com/berita/443533/hendry-munief-siak-layak-jadi-ikon-wisata-budaya-melayu-indonesia",
+      "publishedOn": "2026-05-09",
+      "image": "siak-palace-original.jpg",
+      "imageAlt": "Istana Siak Sri Indrapura, Kabupaten Siak",
+      "imageCredit": "Foto: Wagino 20100516, CC BY-SA 3.0, Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Istana_Kerajaan_Siak_(2).jpg"
+    },
+    {
+      "slug": "wisman-riau-agustus-2026",
+      "featured": false,
+      "category": "travel-news",
+      "title": "Wisman ke Riau Agustus 2026: Malaysia Masih Terbanyak",
+      "summary": "BPS Riau mencatat 23.144 kunjungan wisatawan mancanegara pada Agustus 2026, naik 3,08 persen dari Juli tetapi turun 10,51 persen dari Agustus tahun lalu. Wisatawan Malaysia mendominasi, dan Bandara SSK II Pekanbaru menjadi pintu imigrasi tersibuk.",
+      "originalTitle": "BPS Riau Catat Kunjungan Wisman Agustus 2026 Naik 3,08 Persen",
+      "sourceName": "Dinas Pariwisata Provinsi Riau",
+      "sourceUrl": "https://pariwisata.riau.go.id/berita/29/bps-riau-catat-kunjungan-wisman-agustus-2026-naik-308-persen",
+      "publishedOn": "2026-10-01",
+      "image": "story-bandara-ssk-ii-pekanbaru.jpg",
+      "imageAlt": "Aula keberangkatan Bandara Sultan Syarif Kasim II, Pekanbaru",
+      "imageCredit": "Foto: D.W. Fisher-Freberg, CC BY-SA 3.0, Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Departure_hall_of_SSQ_II.JPG"
+    }
+  ]
+}

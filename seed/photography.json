@@ -1,0 +1,86 @@
+{
+  "photos": [
+    {
+      "filename": "taman-nasional-zamrud-original.jpg",
+      "alt": "Aerial view of Lake Pulau Besar, one of the two lakes of Zamrud National Park in Siak.",
+      "credit": "Photo: Balai Besar Konservasi Sumber Daya Alam Riau, Public domain (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danau_Pulau_Besar_Taman_Nasional_Zamrud.jpg",
+      "license": "Public domain"
+    },
+    {
+      "filename": "pacu-jalur-kuantan-original.jpg",
+      "alt": "Aerial view of a long Pacu Jalur racing boat on the Kuantan river, the tradition held at Tepian Narosa.",
+      "credit": "Photo: Nocomentapapun, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacu_Jalur_culture.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "filename": "sungai-kampar-original.jpg",
+      "alt": "The Kampar River seen from the Pangkalan Kerinci Kampar Bridge in Pelalawan.",
+      "credit": "Photo: Firzafp, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampar_River_(view_from_Pangkalan_Kerinci_Kampar_Bridge)_-_Pelalawan,_RI.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "filename": "klenteng-ing-hok-kiong-original.jpg",
+      "alt": "Ing Hok Kiong Temple in the centre of Bagansiapiapi.",
+      "credit": "Photo: Anak Bagan, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inhokkiong_Temple.JPG",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "filename": "pulau-rupat-original.jpg",
+      "alt": "Aerial view of Rupat Island off the coast of Bengkalis Regency.",
+      "credit": "Photo: Slleong, CC0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupat_2.jpg",
+      "license": "CC0"
+    },
+    {
+      "filename": "istana-sayap-pelalawan-original.jpg",
+      "alt": "The replica of Istana Sayap, the Pelalawan palace, in Pelalawan.",
+      "credit": "Photo: Hazen Lel, CC0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Istana_Sayap.jpg",
+      "license": "CC0"
+    },
+    {
+      "filename": "masjid-agung-an-nur-original.jpg",
+      "alt": "Visitors flying kites on the lawn in front of An-Nur Grand Mosque in Pekanbaru.",
+      "credit": "Photo: D.W. Fisher-Freberg, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kite_flying_in_front_of_Masjid_Agung_An-Nur.JPG",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "filename": "tugu-zapin-original.jpg",
+      "alt": "The Tugu Zapin monument in Pekanbaru.",
+      "credit": "Photo: m syamsil, CC BY-SA 3.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patung_Seksi_depan_Gubernuran_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "filename": "perpustakaan-soeman-hs-original.jpg",
+      "alt": "Architectural relief model of the Soeman Hs library building, displayed at the library.",
+      "credit": "Photo: Arie infinitum, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Relief_Perpustakaan_Soeman_HS.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "filename": "alam-mayang-original.jpg",
+      "alt": "Stone Moai-style head statues in the grounds of Alam Mayang, Pekanbaru.",
+      "credit": "Photo: Okutabia, CC BY-SA 4.0 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patung_batu_Moai.jpg",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "assignments": {
+    "taman-nasional-zamrud": "taman-nasional-zamrud-original.jpg",
+    "pacu-jalur-tepian-narosa": "pacu-jalur-kuantan-original.jpg",
+    "kampar-river": "sungai-kampar-original.jpg",
+    "klenteng-ing-hok-kiong": "klenteng-ing-hok-kiong-original.jpg",
+    "rupat-island": "pulau-rupat-original.jpg",
+    "istana-sayap-pelalawan": "istana-sayap-pelalawan-original.jpg",
+    "an-nur": "masjid-agung-an-nur-original.jpg",
+    "tugu-zapin": "tugu-zapin-original.jpg",
+    "perpustakaan-soeman-hs": "perpustakaan-soeman-hs-original.jpg",
+    "alam-mayang": "alam-mayang-original.jpg"
+  }
+}

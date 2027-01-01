@@ -1,0 +1,68 @@
+{
+  "name": "figma-make-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_OPTIONS=--no-deprecation next dev --port ${PORT:-3000} --hostname 0.0.0.0",
+    "build": "NODE_OPTIONS=--no-deprecation payload build",
+    "start": "NODE_OPTIONS=--no-deprecation next start",
+    "format": "oxfmt",
+    "generate:importmap": "NODE_OPTIONS=--no-deprecation payload generate:importmap",
+    "generate:types": "NODE_OPTIONS=--no-deprecation payload generate:types",
+    "payload": "NODE_OPTIONS=--no-deprecation payload",
+    "local:dev": "node scripts/local.mjs dev",
+    "local:build": "node scripts/local.mjs build",
+    "local:start": "node scripts/local.mjs start",
+    "local:seed": "node scripts/local.mjs seed",
+    "local:admin": "node scripts/local.mjs admin",
+    "local:init": "node scripts/local.mjs init",
+    "local:reset": "node scripts/local.mjs reset",
+    "local:payload": "node scripts/local.mjs payload",
+    "local:backup": "node scripts/data-tools.mjs backup",
+    "local:restore": "node scripts/data-tools.mjs restore",
+    "local:package": "node scripts/data-tools.mjs package",
+    "local:migrate-check": "node scripts/migration-check.mjs"
+  },
+  "dependencies": {
+    "@payloadcms/db-sqlite": "4.0.0-beta.3",
+    "@payloadcms/figma": "1.0.0-beta.1",
+    "@payloadcms/next": "4.0.0-beta.3",
+    "@payloadcms/plugin-cloud-storage": "4.0.0-beta.3",
+    "@payloadcms/plugin-mcp": "4.0.0-beta.3",
+    "@payloadcms/richtext-lexical": "4.0.0-beta.3",
+    "@payloadcms/translations": "4.0.0-beta.3",
+    "@payloadcms/ui": "4.0.0-beta.3",
+    "graphql": "^16.8.1",
+    "html-react-parser": "^5.2.10",
+    "monaco-editor": "0.55.1",
+    "next": "16.4.0",
+    "payload": "4.0.0-beta.3",
+    "pdf-lib": "^1.17.1",
+    "qrcode-generator": "^2.0.4",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "sharp": "^0.35.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "oxfmt": "^0.2.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.9.0",
+    "pnpm": "^9 || ^10"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp",
+      "esbuild",
+      "unrs-resolver"
+    ]
+  }
+}
